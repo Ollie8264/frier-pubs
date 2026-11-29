@@ -1616,7 +1616,8 @@
     "hasQuizNight": false,
     "hasLiveMusic": false,
     "hasRealFire": false,
-    "hasWifi": false
+    "hasWifi": false,
+    "hygieneRating": "AwaitingInspection"
   },
   {
     "id": "osm-node-12595899238",
