@@ -17455,7 +17455,7 @@
     "lat": 51.5054882,
     "lng": -0.0899125,
     "address": "8, Bedale Street, London, SE1 9AL",
-    "hasFood": false,
+    "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
     "hasDarts": false,
@@ -17467,7 +17467,8 @@
     "hasLiveMusic": false,
     "hasRealFire": false,
     "hasWifi": false,
-    "rating": 4.3
+    "rating": 4.3,
+    "hygieneRating": 4
   },
   {
     "id": "osm-node-13376685635",
