@@ -10398,7 +10398,8 @@
     "sunPattern": "all-day",
     "peakSunHour": 11.8,
     "sunStartHour": 6.5,
-    "sunEndHour": 16.9
+    "sunEndHour": 16.9,
+    "hygieneRating": 5
   },
   {
     "id": "osm-node-12997756180",
@@ -12426,7 +12427,8 @@
     "sunPattern": "midday",
     "peakSunHour": 11.8,
     "sunStartHour": 7.3,
-    "sunEndHour": 15.4
+    "sunEndHour": 15.4,
+    "hygieneRating": 5
   },
   {
     "id": "osm-node-25510381",
@@ -21016,7 +21018,6 @@
     "address": "Great Tower Street, London, EC3R 5AR",
     "openingHours": "Mo-We 12:00-23:00; Th 12:00-01:00; Fr 12:00-00:00; Sa 11:00-00:00; Su 11:00-23:00",
     "phone": "+44 20 7929 2545",
-    "website": "https://drink.brewdog.com/uk/brewdog-tower-hill-outpost",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -21882,7 +21883,8 @@
     "sunPattern": "all-day",
     "peakSunHour": 10.3,
     "sunStartHour": 5,
-    "sunEndHour": 15.6
+    "sunEndHour": 15.6,
+    "hygieneRating": 5
   },
   {
     "id": "google-51.51063--0.13534",
@@ -22244,7 +22246,8 @@
     "sunPattern": "midday",
     "peakSunHour": 12.4,
     "sunStartHour": 7.4,
-    "sunEndHour": 16.6
+    "sunEndHour": 16.6,
+    "hygieneRating": 5
   },
   {
     "id": "osm-way-572506209",
@@ -25542,7 +25545,8 @@
     "sunPattern": "morning",
     "peakSunHour": 7.6,
     "sunStartHour": 5,
-    "sunEndHour": 10.3
+    "sunEndHour": 10.3,
+    "hygieneRating": 4
   },
   {
     "id": "osm-node-11674123843",
@@ -27669,7 +27673,6 @@
     "address": "142, Shaftesbury Avenue, London, WC2H 8HJ",
     "openingHours": "Mo-Sa 12:00-23:30; Su 12:00-22:30",
     "phone": "+44 20 7836 3119",
-    "website": "https://drink.brewdog.com/uk/brewdog-seven-dials",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -48808,7 +48811,6 @@
     "lng": -0.0556186,
     "address": "27, Vyner Street, London, E2 9DQ",
     "phone": "+44 20 8980 5305",
-    "website": "https://www.thevictory.uk/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -55049,7 +55051,8 @@
     "sunPattern": "midday",
     "peakSunHour": 12.1,
     "sunStartHour": 6.9,
-    "sunEndHour": 16.8
+    "sunEndHour": 16.8,
+    "hygieneRating": "AwaitingInspection"
   },
   {
     "id": "osm-node-12977876046",
