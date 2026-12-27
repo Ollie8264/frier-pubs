@@ -5027,7 +5027,6 @@
     "lng": -0.1759581,
     "address": "329, King's Road, London",
     "phone": "+44 20 7352 4087",
-    "website": "https://www.aztecalatinlounge.com/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -10321,7 +10320,8 @@
     "sunPattern": "morning",
     "peakSunHour": 9.4,
     "sunStartHour": 7.5,
-    "sunEndHour": 14.2
+    "sunEndHour": 14.2,
+    "hygieneRating": 4
   },
   {
     "id": "gp-51.49633--0.04133",
@@ -11056,7 +11056,8 @@
     "hasRealFire": false,
     "hasWifi": false,
     "rating": 4.3,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/grafton-arms"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/grafton-arms",
+    "hygieneRating": 5
   },
   {
     "id": "osm-node-2961946211",
@@ -22792,7 +22793,8 @@
     "hasRealFire": false,
     "hasWifi": false,
     "rating": 4.7,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/imperial"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/imperial",
+    "hygieneRating": 5
   },
   {
     "id": "osm-way-160683906",
@@ -25063,7 +25065,8 @@
     "hasLiveMusic": false,
     "hasRealFire": false,
     "hasWifi": false,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/kings-head"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/kings-head",
+    "hygieneRating": 4
   },
   {
     "id": "osm-node-25746185",
@@ -25289,7 +25292,8 @@
     "hasRealFire": false,
     "hasWifi": true,
     "rating": 4.2,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/golden-lion"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/golden-lion",
+    "hygieneRating": 5
   },
   {
     "id": "osm-node-497232352",
@@ -29767,7 +29771,8 @@
     "hasRealFire": false,
     "hasWifi": false,
     "rating": 4.2,
-    "website": "https://www.greeneking-pubs.co.uk/pubs/greater-london/duke-of-york"
+    "website": "https://www.greeneking-pubs.co.uk/pubs/greater-london/duke-of-york",
+    "hygieneRating": 5
   },
   {
     "id": "osm-node-4360209691",
@@ -32619,7 +32624,8 @@
     "hasRealFire": false,
     "hasWifi": false,
     "rating": 4.2,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/dickens-tavern"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/dickens-tavern",
+    "hygieneRating": 3
   },
   {
     "id": "osm-way-264131977",
@@ -34139,7 +34145,8 @@
     "hasRealFire": false,
     "hasWifi": false,
     "rating": 4.2,
-    "website": "https://www.greeneking.co.uk/pubs/greater-london/fountains-abbey"
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/fountains-abbey",
+    "hygieneRating": 5
   },
   {
     "id": "osm-way-267306006",
@@ -38546,7 +38553,6 @@
     "lng": -0.0723147,
     "address": "32, Hanbury Street, London, E1 6QR",
     "openingHours": "Mo off; Tu-We 12:00-21:00; Th-Sa 12:00-22:00; Su 12:00-21:00",
-    "website": "https://www.threerounds.co.uk/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -56711,7 +56717,6 @@
     "lat": 51.5480934,
     "lng": -0.1100705,
     "address": "489, Liverpool Road, London, N7 8NS",
-    "website": "https://www.islingtonblend.co.uk/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
@@ -57285,7 +57290,6 @@
     "lat": 51.5495175,
     "lng": -0.054525,
     "address": "418, Mare Street, London, E8 1HP",
-    "website": "https://www.thecrownhackney.co.uk/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
