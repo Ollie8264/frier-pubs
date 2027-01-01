@@ -8352,7 +8352,7 @@
     "name": "The Belgravia",
     "lat": 51.4924915,
     "lng": -0.1514301,
-    "hasFood": false,
+    "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
     "hasDarts": false,
@@ -8363,7 +8363,8 @@
     "hasQuizNight": false,
     "hasLiveMusic": false,
     "hasRealFire": false,
-    "hasWifi": false
+    "hasWifi": false,
+    "hygieneRating": "AwaitingInspection"
   },
   {
     "id": "osm-way-448872664",
@@ -22477,7 +22478,6 @@
     "lat": 51.5108733,
     "lng": -0.1290126,
     "address": "13-17, Bear Street, London, WC2H 7AS",
-    "website": "https://www.zoobar.co.uk/",
     "hasFood": true,
     "hasLiveSport": false,
     "hasPoolTable": false,
